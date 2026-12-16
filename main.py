@@ -10,8 +10,8 @@ import os
 from pathlib import Path
 
 ENTRY = (
-    "Second Sock Day: wear your happiest mismatched socks, take a tiny "
-    "victory lap around the room, and toast whatever almost worked today."
+    "Second Sock Day: wear your happiest mismatched socks, parade around "
+    "the room, photograph your feet, and toast whatever almost worked today."
 )
 
 
